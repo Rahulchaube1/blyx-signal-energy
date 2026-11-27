@@ -1,0 +1,12 @@
+{
+  "signal_energy": {
+    "prefix": "signal_energy",
+    "body": "signal_energy(${1:samples})",
+    "description": "Signal Energy \u00b7 Sum squared amplitudes of a finite signal block for comparing energy across equal-length windows."
+  },
+  "Import signal_energy": {
+    "prefix": "use_signal_energy",
+    "body": "use vendor::signal_energy::signal_energy;",
+    "description": "Import the installed Signal Energy module"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "blyx-signal-energy",
+  "displayName": "Signal Energy for Blyx",
+  "publisher": "RahulChaube",
+  "version": "0.1.1",
+  "description": "Sum squared amplitudes of a finite signal block for comparing energy across equal-length windows.",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Snippets"
+  ],
+  "icon": "icon.png",
+  "homepage": "https://nest.blyx-lang.space/packages/signal_energy.html",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rahulchaube1/blyx-signal-energy.git"
+  },
+  "contributes": {
+    "snippets": [
+      {
+        "language": "blyx",
+        "path": "./snippets.json"
+      }
+    ]
+  }
+}
