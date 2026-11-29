@@ -6,6 +6,9 @@ Sum squared amplitudes of a finite signal block for comparing energy across equa
 
 Audio and image processing · library · 0.1.1
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-signal-energy](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-signal-energy.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-signal-energy)
+
 ## Function
 
 ```blyx
